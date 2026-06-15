@@ -1,0 +1,99 @@
+<<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>SMART EXAM</h1>
+
+    <!-- LOGIN -->
+    <div id="login">
+        <h2>Login Peserta</h2>
+
+        <input type="text" id="nama" placeholder="Masukkan Nama">
+        <br><br>
+
+        <input type="text" id="nim" placeholder="Masukkan NIM">
+        <br><br>
+
+        <button onclick="mulaiUjian()">Mulai Ujian</button>
+    </div>
+
+    <!-- UJIAN -->
+    <div id="ujian" style="display:none;">
+
+        <h2>Ujian Online</h2>
+
+        <div id="timer">Waktu: 300 detik</div>
+
+        <hr>
+
+        <h3>Soal 1</h3>
+        <p>Ibukota Indonesia adalah?</p>
+
+        <input type="radio" name="q1" value="A"> Jakarta<br>
+        <input type="radio" name="q1" value="B"> Bandung<br>
+        <input type="radio" name="q1" value="C"> Surabaya<br>
+        <input type="radio" name="q1" value="D"> Medan<br>
+
+        <hr>
+
+        <h3>Soal 2</h3>
+        <p>Bahasa pemrograman untuk web adalah?</p>
+
+        <input type="radio" name="q2" value="A"> JavaScript<br>
+        <input type="radio" name="q2" value="B"> Excel<br>
+        <input type="radio" name="q2" value="C"> Word<br>
+        <input type="radio" name="q2" value="D"> Photoshop<br>
+
+        <hr>
+
+        <h3>Soal 3</h3>
+        <p>10 × 5 = ?</p>
+
+        <input type="radio" name="q3" value="A"> 40<br>
+        <input type="radio" name="q3" value="B"> 45<br>
+        <input type="radio" name="q3" value="C"> 50<br>
+        <input type="radio" name="q3" value="D"> 55<br>
+
+        <hr>
+
+        <h3>Soal 4</h3>
+        <p>Perangkat untuk koneksi internet adalah?</p>
+
+        <input type="radio" name="q4" value="A"> Mouse<br>
+        <input type="radio" name="q4" value="B"> Modem<br>
+        <input type="radio" name="q4" value="C"> Keyboard<br>
+        <input type="radio" name="q4" value="D"> Monitor<br>
+
+        <hr>
+
+        <h3>Soal 5</h3>
+        <p>Kepanjangan CPU adalah?</p>
+
+        <input type="radio" name="q5" value="A"> Central Processing Unit<br>
+        <input type="radio" name="q5" value="B"> Computer Processing Utility<br>
+        <input type="radio" name="q5" value="C"> Central Program Utility<br>
+        <input type="radio" name="q5" value="D"> Computer Personal Unit<br>
+
+        <br><br>
+
+        <button onclick="cekNilai()">Submit</button>
+
+    </div>
+
+    <!-- HASIL -->
+    <div id="hasil"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
